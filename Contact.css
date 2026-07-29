@@ -1,0 +1,327 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: hsl(148, 38%, 91%);
+    height: 100vh;
+    font-family: "Karla", sans-serif
+}
+
+main {
+    position: relative;
+}
+
+.section-form {
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    position: relative;
+    top: 7rem;
+    left: 1.1rem;
+    width: 90%;
+    padding: 1rem 2rem;
+}
+
+form label {
+    padding: 1rem 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-control {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-control label {
+    color: hsl(187, 24%, 22%);
+    font-size: 16px;
+    padding-bottom: .8rem;
+}
+
+sup {
+    color: hsl(169, 82%, 27%);
+}
+
+.input-control input {
+    border: 1px solid hsl(187, 24%, 22%);
+    border-radius: 10px;
+    display: block;
+    height: 50px;
+    outline: none;
+}
+
+.input-control input:focus {
+    border: 1px solid hsl(169, 82%, 27%);
+}
+
+.input-control.success input {
+    border-color: hsl(169, 82%, 27%);
+}
+
+.input-control.error input {
+    border-color: hsl(0, 66%, 54%);
+}
+
+.input-control.success textarea {
+    border-color: hsl(169, 82%, 27%);
+}
+
+.input-control.error textarea {
+    border-color: hsl(0, 66%, 54%);
+}
+
+.input-control .error {
+    color: hsl(0, 66%, 54%);
+}
+
+small {
+    padding: .4rem;
+}
+
+.Query-group {
+    color: hsl(187, 24%, 22%);
+    padding: 1rem 0;
+}
+
+.Query-group .error {
+    padding-top: 1rem;
+    padding-left: .4rem;
+    color: hsl(0, 66%, 54%);
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.option-label {
+    height: 50px;
+    border: 1px solid hsl(186, 15%, 59%);
+    border-radius: 8px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-top: 10px;
+    padding-left: 20px;
+    color: hsl(187, 24%, 22%);
+}
+
+.option-label:focus-within {
+    background-color: hsl(148, 38%, 91%);
+    border-color: hsl(169, 82%, 27%);
+}
+
+.option-label:hover {
+    cursor: pointer;
+    border-color: hsl(169, 82%, 27%);
+}
+
+.option-input {
+    outline: 0;
+    accent-color: hsl(169, 82%, 27%)
+}
+
+.Qurey .error {
+    color: hsl(0, 66%, 54%);
+}
+
+textarea {
+    border: 1px solid hsl(187, 24%, 22%);
+    border-radius: 10px;
+    height: 10rem;
+    outline: none;
+}
+
+textarea:focus {
+    border: 1px solid hsl(169, 82%, 27%);
+}
+
+.consent-checked {
+    position: relative;
+    top: -1rem;
+}
+
+.consent-checked input {
+    position: relative;
+}
+
+.consent-input {
+    outline: 0;
+    accent-color: hsl(169, 82%, 27%)
+}
+
+.consent-checked p {
+    color: hsl(187, 24%, 22%);
+    position: relative;
+    top: 3rem;
+    padding: 0 1.8rem;
+}
+
+.submitBtn {
+    position: relative;
+    top: -1rem;
+    padding: 1rem 0;
+}
+
+button {
+    background-color: hsl(169, 82%, 27%);
+    border: 1px solid hsl(169, 82%, 27%);
+    border-radius: 10px;
+    color: hsl(0, 0%, 100%);
+    font-weight: 700;
+    height: 50px;
+    width: 100%;
+}
+
+.section-success {
+    background-color: hsl(187, 24%, 22%);
+    border: 1px solid hsl(187, 24%, 22%);
+    border-radius: 10px;
+    color: hsl(0, 0%, 100%);
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 1.1rem;
+    width: 90%;
+}
+
+.section-success img {
+    position: relative;
+    top: 1rem;
+    left: 1rem;
+}
+
+.section-success h3 {
+    position: relative;
+    top: -8px;
+    padding: 0 3rem;
+}
+
+.section-success p {
+    padding: .9rem 1.4rem;
+}
+
+@media screen and (max-width: 375px) {
+
+.consent-checked {
+    position: relative;
+    top: -1.2rem;
+}
+
+.consent-checked input {
+    position: relative;
+}
+
+.consent-checked p {
+    color: hsl(187, 24%, 22%);
+    position: relative;
+    top: 3rem;
+    padding: 0 1rem;
+    margin-left: .8rem;
+}
+    
+}
+
+@media screen and (min-width: 1440px) {
+main {
+        display: flex;
+        justify-content: center;
+    }
+
+.section-form {
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    position: relative;
+    top: 7rem;
+    left: 0;
+    width: 50%;
+    padding: 1rem 2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.form-group input {
+    width: 20rem;
+}
+
+.input-control input:hover {
+    border: 1px solid hsl(169, 82%, 27%);
+    cursor: pointer;
+}
+
+small {
+    padding-top: .8rem;
+}
+
+.Query-group .error {
+    padding-top: 1rem;
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.option-label {
+    height: 50px;
+    border: 1px solid hsl(186, 15%, 59%);
+    border-radius: 8px;
+    display: flex;
+    gap: 1rem;
+    margin-top: 10px;
+    padding-left: 20px;
+    padding-right: 9.2rem;
+    color: hsl(187, 24%, 22%);
+}
+
+.consent-checked p {
+    color: hsl(187, 24%, 22%);
+    position: relative;
+    top: 2.1rem;
+    padding: 0 1rem;
+    margin-left: .8rem;
+}
+
+.section-success {
+    background-color: hsl(187, 24%, 22%);
+    border: 1px solid hsl(187, 24%, 22%);
+    border-radius: 10px;
+    color: hsl(0, 0%, 100%);
+    display: none;
+    position: absolute;
+    top: 1rem;
+    left: 30rem;
+    width: 32%;
+}
+
+.section-success img {
+    position: relative;
+    top: 1rem;
+    left: 1rem;
+}
+
+.section-success h3 {
+    position: relative;
+    top: -8px;
+    padding: 0 3rem;
+}
+
+.section-success p {
+    padding: 1rem 1.4rem;
+}
+
+button:hover {
+    cursor: pointer;
+}
+}
