@@ -102,11 +102,9 @@ small {
 
 .option-label {
     height: 50px;
-    /* width: 350px; */
     border: 1px solid hsl(186, 15%, 59%);
     border-radius: 8px;
     display: flex;
-    /* align-items: center; */
     justify-content: flex-start;
     gap: 1rem;
     margin-top: 10px;
@@ -275,19 +273,11 @@ small {
     justify-content: space-between;
 }
 
-/* .radio-input input {
-    width: 10rem;
-} */
-
-
 .option-label {
     height: 50px;
-    /* width: 350px; */
     border: 1px solid hsl(186, 15%, 59%);
     border-radius: 8px;
     display: flex;
-    /* align-items: center;
-    justify-content: flex-start; */
     gap: 1rem;
     margin-top: 10px;
     padding-left: 20px;
