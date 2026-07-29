@@ -61,7 +61,6 @@ const validateInputs = () => {
     const lastNameValue = lastName.value.trim();
     const emailValue = email.value.trim();
     const textAreaValue = textArea.value.trim();
-    // const checkBoxValue = checkBox.value.trim();
 
     if(firstNameValue === '') {
         setError(firstName, 'This field is required');
